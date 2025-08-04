@@ -1,0 +1,1 @@
+gcc main.c .\BRSAE.dll -o BRSAE

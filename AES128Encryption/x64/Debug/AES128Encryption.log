@@ -1,0 +1,11 @@
+﻿  AES128Encryption.cpp
+C:\Workfiles\36_Repositary\AES128Encryption\AES128Encryption\AES128Encryption.cpp(361,23): warning C4018: '<': signed/unsigned mismatch
+C:\Workfiles\36_Repositary\AES128Encryption\AES128Encryption\AES128Encryption.cpp(423,23): warning C4018: '<': signed/unsigned mismatch
+C:\Workfiles\36_Repositary\AES128Encryption\AES128Encryption\AES128Encryption.cpp(478,13): warning C4566: character represented by universal-character-name '\u4F4D' cannot be represented in the current code page (1252)
+C:\Workfiles\36_Repositary\AES128Encryption\AES128Encryption\AES128Encryption.cpp(478,13): warning C4566: character represented by universal-character-name '\u7B97' cannot be represented in the current code page (1252)
+C:\Workfiles\36_Repositary\AES128Encryption\AES128Encryption\AES128Encryption.cpp(478,13): warning C4566: character represented by universal-character-name '\u6CD5' cannot be represented in the current code page (1252)
+C:\Workfiles\36_Repositary\AES128Encryption\AES128Encryption\AES128Encryption.cpp(478,13): warning C4566: character represented by universal-character-name '\u52A0' cannot be represented in the current code page (1252)
+C:\Workfiles\36_Repositary\AES128Encryption\AES128Encryption\AES128Encryption.cpp(478,13): warning C4566: character represented by universal-character-name '\u5BC6' cannot be represented in the current code page (1252)
+C:\Workfiles\36_Repositary\AES128Encryption\AES128Encryption\AES128Encryption.cpp(478,13): warning C4566: character represented by universal-character-name '\u548C' cannot be represented in the current code page (1252)
+C:\Workfiles\36_Repositary\AES128Encryption\AES128Encryption\AES128Encryption.cpp(478,13): warning C4566: character represented by universal-character-name '\u89E3' cannot be represented in the current code page (1252)
+  AES128Encryption.vcxproj -> C:\Workfiles\36_Repositary\AES128Encryption\x64\Debug\AES128Encryption.exe
